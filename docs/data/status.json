@@ -1,12 +1,11 @@
 {
- "generated_at": "2026-12-20T20:14+07:00",
- "position": 4,
+ "generated_at": "2026-12-21T00:45+07:00",
+ "position": 3,
  "summary": {
   "level": "yellow",
   "status_line": "คลองระพีพัฒน์ แยกใต้ น้ำมาก (ห่างตลิ่ง 1.29 ม.)",
   "water_lines": [
-   "กรมชลฯ กำลังส่งน้ำเข้าคลองระพีพัฒน์ 52 ลบ.ม./วินาที · ระพีพัฒน์มักขึ้นตามภายในราว 1–3 วัน",
-   "ระดับน้ำคลองระพีพัฒน์ (ขอบทุ่งรังสิต) กำลังสูงขึ้น"
+   "กรมชลฯ กำลังส่งน้ำเข้าคลองระพีพัฒน์ 52 ลบ.ม./วินาที · ระพีพัฒน์มักขึ้นตามภายในราว 1–3 วัน"
   ],
   "notes": [
    "ค่าประตูพระนารายณ์เป็นของวันที่ 2026-10-10 อาจไม่เป็นปัจจุบัน"
@@ -35,7 +34,7 @@
      "trend": "steady",
      "trend_m": -0.0,
      "time": "2026-12-20T18:00+07:00",
-     "age_h": 2.2,
+     "age_h": 6.8,
      "stale": false,
      "level": "green",
      "source": "ThaiWater (สสน.)"
@@ -67,7 +66,7 @@
      "trend": null,
      "trend_m": null,
      "time": "2026-12-18T06:00+07:00",
-     "age_h": 62.2,
+     "age_h": 66.8,
      "stale": true,
      "level": "gray",
      "source": "ThaiWater (สสน.)"
@@ -88,14 +87,14 @@
    "gate": {
     "q": 52.0,
     "date": "2026-10-10",
-    "age_days": 71,
+    "age_days": 72,
     "stale": true,
     "open": true,
     "note": "ผังน้ำ ชป. 06:00 น."
    },
    "level": "gray",
    "rising": true,
-   "here": false
+   "here": true
   },
   {
    "n": 4,
@@ -108,17 +107,17 @@
      "code": "CAN001",
      "label": "แยกตก (คลองหลวง)",
      "official_name": "คลองระพีพัฒน์แยกตก",
-     "wl": 2.56,
+     "wl": 2.42,
      "bank": 4.56,
-     "to_bank": 2.0,
-     "pct": 61.5,
+     "to_bank": 2.14,
+     "pct": 58.9,
      "q": null,
      "qmax": null,
      "q_pct": null,
-     "trend": "up",
-     "trend_m": 0.16,
-     "time": "2026-12-20T19:50+07:00",
-     "age_h": 0.4,
+     "trend": "steady",
+     "trend_m": 0.05,
+     "time": "2026-12-21T00:30+07:00",
+     "age_h": 0.3,
      "stale": false,
      "level": "green",
      "source": "ThaiWater (สสน.)"
@@ -135,17 +134,17 @@
      "qmax": null,
      "q_pct": null,
      "trend": "steady",
-     "trend_m": -0.01,
-     "time": "2026-12-20T20:00+07:00",
-     "age_h": 0.2,
+     "trend_m": -0.02,
+     "time": "2026-12-21T00:30+07:00",
+     "age_h": 0.3,
      "stale": false,
      "level": "yellow",
      "source": "ThaiWater (สสน.)"
     }
    ],
    "level": "yellow",
-   "rising": true,
-   "here": true
+   "rising": false,
+   "here": false
   },
   {
    "n": 5,
@@ -197,8 +196,8 @@
      "q_pct": null,
      "trend": "steady",
      "trend_m": -0.02,
-     "time": "2026-12-20T20:00+07:00",
-     "age_h": 0.2,
+     "time": "2026-12-21T00:30+07:00",
+     "age_h": 0.3,
      "stale": false,
      "level": "green",
      "source": "ThaiWater (สสน.)"
@@ -277,7 +276,7 @@
    "trend": "steady",
    "trend_m": 0.0,
    "time": "2026-12-20T18:00+07:00",
-   "age_h": 2.2,
+   "age_h": 6.8,
    "stale": false,
    "level": "green",
    "source": "ThaiWater (สสน.)",
@@ -285,29 +284,13 @@
   }
  ],
  "rain": {
-  "past24_mm": 0.4,
+  "past24_mm": 0.6,
   "past24_class": "ฝนเล็กน้อย",
   "next24_mm": 0.0,
   "next24_class": "ไม่มีฝน",
   "peak_mm_h": 0.0,
   "peak_time": null,
   "hourly": [
-   {
-    "t": "2026-12-20T21:00+07:00",
-    "mm": 0.0
-   },
-   {
-    "t": "2026-12-20T22:00+07:00",
-    "mm": 0.0
-   },
-   {
-    "t": "2026-12-20T23:00+07:00",
-    "mm": 0.0
-   },
-   {
-    "t": "2026-12-21T00:00+07:00",
-    "mm": 0.0
-   },
    {
     "t": "2026-12-21T01:00+07:00",
     "mm": 0.0
@@ -383,9 +366,25 @@
    {
     "t": "2026-12-21T19:00+07:00",
     "mm": 0.0
+   },
+   {
+    "t": "2026-12-21T20:00+07:00",
+    "mm": 0.0
+   },
+   {
+    "t": "2026-12-21T21:00+07:00",
+    "mm": 0.0
+   },
+   {
+    "t": "2026-12-21T22:00+07:00",
+    "mm": 0.0
+   },
+   {
+    "t": "2026-12-21T23:00+07:00",
+    "mm": 0.0
    }
   ],
-  "model_run": "2026-12-20T20:14+07:00",
+  "model_run": "2026-12-21T00:45+07:00",
   "source": "Open-Meteo (CC BY 4.0)",
   "lat": 14.03,
   "lon": 100.62
