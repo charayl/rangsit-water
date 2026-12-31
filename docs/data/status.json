@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T05:51+07:00",
+ "generated_at": "2026-12-31T10:11+07:00",
  "position": 3,
  "summary": {
   "level": "green",
@@ -34,7 +34,7 @@
      "trend": null,
      "trend_m": null,
      "time": "2026-12-29T15:00+07:00",
-     "age_h": 38.9,
+     "age_h": 43.2,
      "stale": true,
      "level": "gray",
      "source": "ThaiWater (สสน.)"
@@ -66,7 +66,7 @@
      "trend": null,
      "trend_m": null,
      "time": "2026-12-29T12:00+07:00",
-     "age_h": 41.9,
+     "age_h": 46.2,
      "stale": true,
      "level": "gray",
      "source": "ThaiWater (สสน.)"
@@ -107,17 +107,17 @@
      "code": "CAN001",
      "label": "แยกตก (คลองหลวง)",
      "official_name": "คลองระพีพัฒน์แยกตก",
-     "wl": 2.17,
+     "wl": 2.16,
      "bank": 4.56,
-     "to_bank": 2.39,
-     "pct": 54.0,
+     "to_bank": 2.4,
+     "pct": 53.9,
      "q": null,
      "qmax": null,
      "q_pct": null,
      "trend": "steady",
-     "trend_m": 0.02,
-     "time": "2026-12-31T05:30+07:00",
-     "age_h": 0.4,
+     "trend_m": 0.04,
+     "time": "2026-12-31T10:00+07:00",
+     "age_h": 0.2,
      "stale": false,
      "level": "green",
      "source": "ThaiWater (สสน.)"
@@ -126,17 +126,17 @@
      "code": "BKK013",
      "label": "แยกใต้ (หนองเสือ)",
      "official_name": "คลองระพีพัฒน์แยกใต้ หนองเสือ",
-     "wl": 2.56,
+     "wl": 2.55,
      "bank": 3.96,
-     "to_bank": 1.4,
-     "pct": 69.2,
+     "to_bank": 1.41,
+     "pct": 68.9,
      "q": null,
      "qmax": null,
      "q_pct": null,
      "trend": "steady",
-     "trend_m": 0.04,
-     "time": "2026-12-31T05:30+07:00",
-     "age_h": 0.4,
+     "trend_m": 0.03,
+     "time": "2026-12-31T10:00+07:00",
+     "age_h": 0.2,
      "stale": false,
      "level": "green",
      "source": "ThaiWater (สสน.)"
@@ -187,17 +187,17 @@
      "code": "BKK015",
      "label": "คลอง 8 ลำลูกกา",
      "official_name": "คลองหกวา ลำลูกกา คลอง8",
-     "wl": 0.07,
+     "wl": 0.05,
      "bank": 2.71,
-     "to_bank": 2.64,
-     "pct": 49.1,
+     "to_bank": 2.66,
+     "pct": 48.7,
      "q": null,
      "qmax": null,
      "q_pct": null,
      "trend": "steady",
      "trend_m": -0.04,
-     "time": "2026-12-31T05:30+07:00",
-     "age_h": 0.4,
+     "time": "2026-12-31T10:00+07:00",
+     "age_h": 0.2,
      "stale": false,
      "level": "green",
      "source": "ThaiWater (สสน.)"
@@ -275,8 +275,8 @@
    "q_pct": 3,
    "trend": "steady",
    "trend_m": 0.0,
-   "time": "2026-12-30T16:00+07:00",
-   "age_h": 13.9,
+   "time": "2026-12-31T09:00+07:00",
+   "age_h": 1.2,
    "stale": false,
    "level": "green",
    "source": "ThaiWater (สสน.)",
@@ -291,26 +291,6 @@
   "peak_mm_h": 0.0,
   "peak_time": null,
   "hourly": [
-   {
-    "t": "2026-12-31T06:00+07:00",
-    "mm": 0.0
-   },
-   {
-    "t": "2026-12-31T07:00+07:00",
-    "mm": 0.0
-   },
-   {
-    "t": "2026-12-31T08:00+07:00",
-    "mm": 0.0
-   },
-   {
-    "t": "2026-12-31T09:00+07:00",
-    "mm": 0.0
-   },
-   {
-    "t": "2026-12-31T10:00+07:00",
-    "mm": 0.0
-   },
    {
     "t": "2026-12-31T11:00+07:00",
     "mm": 0.0
@@ -382,9 +362,29 @@
    {
     "t": "2027-01-01T04:00+07:00",
     "mm": 0.0
+   },
+   {
+    "t": "2027-01-01T05:00+07:00",
+    "mm": 0.0
+   },
+   {
+    "t": "2027-01-01T06:00+07:00",
+    "mm": 0.0
+   },
+   {
+    "t": "2027-01-01T07:00+07:00",
+    "mm": 0.0
+   },
+   {
+    "t": "2027-01-01T08:00+07:00",
+    "mm": 0.0
+   },
+   {
+    "t": "2027-01-01T09:00+07:00",
+    "mm": 0.0
    }
   ],
-  "model_run": "2026-12-31T05:51+07:00",
+  "model_run": "2026-12-31T10:11+07:00",
   "source": "Open-Meteo (CC BY 4.0)",
   "lat": 14.03,
   "lon": 100.62
